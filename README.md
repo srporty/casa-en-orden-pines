@@ -25,3 +25,33 @@ Plantillas imprimibles en la tienda [HogarClaroStudio](https://hogarclarostudio.
 ![Cómo organizar el mueble bajo el fregadero](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-1/pin-09.png)
 
 ![Reto de ahorro de enero: 31 días para la cuesta de enero](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-1/pin-10.png)
+
+## Semana 2
+
+![6 retos de ahorro para 2027 (para imprimir)](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-2/pin-11.png)
+
+![Menú de Navidad sin agobios: 7 pasos para organizarlo](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-2/pin-12.png)
+
+![Organiza tu 2027 en una tarde: 7 pasos](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-2/pin-13.png)
+
+![Lista de la compra por secciones del súper](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-2/pin-14.png)
+
+![Reto de ahorro de las 52 semanas: 1.378 € en un año](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-2/pin-15.png)
+
+![Organizar cocinas pequeñas: 8 ideas para ganar espacio](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-2/pin-16.png)
+
+![Planificador semanal: qué apuntar cada domingo](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-2/pin-17.png)
+
+![Cómo hacer el menú semanal en 10 minutos](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-2/pin-18.png)
+
+![Reto de los 100 sobres: cómo funciona y cuánto se ahorra](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-2/pin-19.png)
+
+![Cómo hacer un presupuesto mensual en casa: 6 pasos](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-2/pin-20.png)
+
+![Limpieza de casa: qué hacer a diario, cada semana y cada mes](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-2/pin-21.png)
+
+![Cómo organizar la nevera: qué va en cada balda](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-2/pin-22.png)
+
+![Mes sin gastos: 7 reglas para la cuesta de enero](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-2/pin-23.png)
+
+![7 recibos que revisar en enero para pagar menos](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-2/pin-24.png)
