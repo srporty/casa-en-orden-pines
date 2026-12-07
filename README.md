@@ -55,3 +55,33 @@ Plantillas imprimibles en la tienda [HogarClaroStudio](https://hogarclarostudio.
 ![Mes sin gastos: 7 reglas para la cuesta de enero](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-2/pin-23.png)
 
 ![7 recibos que revisar en enero para pagar menos](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-2/pin-24.png)
+
+## Semana 3
+
+![Festivos de 2027 en España y puentes del año](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-3/pin-25.png)
+
+![Propósitos de Año Nuevo 2027: 6 reglas para cumplirlos](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-3/pin-26.png)
+
+![Calendario familiar 2027: qué apuntar para organizar la casa](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-3/pin-27.png)
+
+![27 cosas que hacer en 2027: ideas para tu lista del año](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-3/pin-28.png)
+
+![Reto del céntimo: ahorra 667,95 € en un año](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-3/pin-29.png)
+
+![Categorías para el presupuesto familiar (en Excel o en papel)](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-3/pin-30.png)
+
+![Tracker de hábitos 2027: 8 hábitos pequeños de casa y ahorro](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-3/pin-31.png)
+
+![Vaciar la cabeza (brain dump): cómo hacerlo en 10 minutos](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-3/pin-32.png)
+
+![Mini calendarios 2027 para imprimir: 6 ideas para tu agenda o bullet journal](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-3/pin-33.png)
+
+![Reto de 30 días para despejar la casa: empieza por la primera semana](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-3/pin-34.png)
+
+![Retos de ahorro para imprimir: 6 ideas cortas y divertidas](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-3/pin-35.png)
+
+![Rutina de mañana sin prisas: 7 pasos para salir a tu hora](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-3/pin-36.png)
+
+![Gastos anuales que rompen el presupuesto: 8 que conviene prever](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-3/pin-37.png)
+
+![Menú semanal saludable para familias: 7 cenas fáciles](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-3/pin-38.png)
