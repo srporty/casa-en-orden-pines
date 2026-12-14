@@ -85,3 +85,33 @@ Plantillas imprimibles en la tienda [HogarClaroStudio](https://hogarclarostudio.
 ![Gastos anuales que rompen el presupuesto: 8 que conviene prever](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-3/pin-37.png)
 
 ![Menú semanal saludable para familias: 7 cenas fáciles](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-3/pin-38.png)
+
+## Semana 4
+
+![Calendario enero 2027: festivos y fechas que apuntar](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-4/pin-39.png)
+
+![Repaso del año: 8 preguntas antes de escribir tus metas de 2027](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-4/pin-40.png)
+
+![Reto de ahorro de 1 € al día: 365 € en un año](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-4/pin-41.png)
+
+![Sobras de Navidad: 7 ideas para aprovecharlas sin tirar nada](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-4/pin-42.png)
+
+![Planificador anual 2027: qué marcar para ver el año en una hoja](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-4/pin-43.png)
+
+![Vision board 2027: cómo hacer tu tablero de metas en 6 pasos](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-4/pin-44.png)
+
+![Tareas de casa para niños por edades: de los 2 a los 12 años](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-4/pin-45.png)
+
+![Regla 50/30/20: cómo repartir el sueldo en tu primer presupuesto](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-4/pin-46.png)
+
+![Plan de ahorro 2027: cuánto guardar a la semana para llegar a tu meta](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-4/pin-47.png)
+
+![Rutina de noche en 6 pasos para dejar listo el día siguiente](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-4/pin-48.png)
+
+![Calendario de cumpleaños 2027: 6 pasos para no olvidar ninguno](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-4/pin-49.png)
+
+![Cómo organizar los papeles de casa: 8 carpetas para tenerlo todo localizado](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-4/pin-50.png)
+
+![Planificador mensual: 7 cosas que revisar el día 1 de cada mes](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-4/pin-51.png)
+
+![Cómo guardar los adornos de Navidad: 7 trucos para encontrarlo todo el año que viene](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-4/pin-52.png)
