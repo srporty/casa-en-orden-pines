@@ -115,3 +115,33 @@ Plantillas imprimibles en la tienda [HogarClaroStudio](https://hogarclarostudio.
 ![Planificador mensual: 7 cosas que revisar el día 1 de cada mes](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-4/pin-51.png)
 
 ![Cómo guardar los adornos de Navidad: 7 trucos para encontrarlo todo el año que viene](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-4/pin-52.png)
+
+## Semana 5
+
+![Vuelta a la rutina después de Navidad: 7 pasos para la primera semana](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-5/pin-53.png)
+
+![Trucos para ahorrar dinero en enero: 8 gestos para la cuesta de enero](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-5/pin-54.png)
+
+![Fechas señaladas de 2027: 8 días que apuntar ya en el calendario](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-5/pin-55.png)
+
+![Táper para el trabajo: 5 comidas para llevar de lunes a viernes](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-5/pin-56.png)
+
+![Organizar tu vida en 2027: la rueda de la vida en 8 áreas](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-5/pin-57.png)
+
+![Plan de lavadoras: cómo organizar la colada de toda la semana](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-5/pin-58.png)
+
+![Cómo ahorrar 1.000 € en 2027: 5 formas de repartirlo](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-5/pin-59.png)
+
+![Planificador diario: cómo organizar tu día en 6 pasos](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-5/pin-60.png)
+
+![Finanzas personales: 7 números que conviene tener claros en enero](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-5/pin-61.png)
+
+![Calendario de estudio: cómo planificar los exámenes en 6 pasos](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-5/pin-62.png)
+
+![Cómo organizar el congelador: 7 reglas para no tirar comida](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-5/pin-63.png)
+
+![Metas familiares para 2027: 8 ideas para cumplir juntos](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-5/pin-64.png)
+
+![Calendario febrero 2027: el mes perfecto, 4 semanas de lunes a domingo](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-5/pin-65.png)
+
+![Mantenimiento de la casa: 8 tareas para tenerla a punto todo el año](https://raw.githubusercontent.com/srporty/casa-en-orden-pines/main/semana-5/pin-66.png)
